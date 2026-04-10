@@ -1,0 +1,420 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gold Shop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'maison_doree/css/templatemo-maison-style.css' %}">
+</head>
+<body>
+    <header class="site-header" id="header">
+        <div class="container">
+            <div class="header-inner">
+                <a href="#" class="logo">Gold <span>Shop</span></a>
+                <nav class="nav-main">
+                    <a href="#collections">Collections</a>
+                    <a href="#story">About</a>
+                    <a href="#craftsmanship">Process</a>
+                    <a href="#contact">Contact</a>
+                    <a href="#contact" class="nav-cta">Book Now</a>
+                </nav>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+    <nav class="mobile-nav" id="mobileNav">
+        <button class="mobile-nav-close" id="mobileNavClose">×</button>
+        <ul class="mobile-nav-links">
+            <li><a href="#collections">Collections</a></li>
+            <li><a href="#story">About</a></li>
+            <li><a href="#craftsmanship">Process</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="mobile-nav-cta">
+            <a href="#contact" class="btn-primary">Book Now</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <p class="text-label hero-tagline">Family Owned Since 1995</p>
+            <h1 class="heading-display hero-title">
+                Handmade Gold<br>Jewelry <em>For You</em>
+            </h1>
+            <p class="text-body hero-description">
+                We make gold jewelry by hand. Every ring, necklace and bracelet
+                is made in our shop by our small team of goldsmiths.
+            </p>
+            <div class="hero-actions">
+                <a href="#collections" class="btn-primary">See Our Work</a>
+                <a href="#story" class="btn-text">Our Story</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-slide active" data-title="Ring Collection" data-price="From $800">
+                <img src="{% static 'maison_doree/images/maison-hero-01.jpg' %}" alt="Gold rings">
+            </div>
+            <div class="hero-slide" data-title="Necklaces" data-price="From $1,200">
+                <img src="{% static 'maison_doree/images/maison-hero-02.jpg' %}" alt="Gold necklace">
+            </div>
+            <div class="hero-slide" data-title="Bracelets" data-price="From $950">
+                <img src="{% static 'maison_doree/images/maison-hero-03.jpg' %}" alt="Gold bracelet">
+            </div>
+            <div class="hero-image-overlay">
+                <p class="overlay-title" id="heroTitle">Ring Collection</p>
+                <p class="overlay-price" id="heroPrice">From $800</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured-piece">
+        <div class="container">
+            <div class="featured-grid">
+                <div class="featured-image-wrapper">
+                    <div class="featured-image">
+                        <img src="{% static 'maison_doree/images/maison-hero-02.jpg' %}" alt="Gold necklace">
+                    </div>
+                    <div class="featured-badge">New</div>
+                </div>
+                <div class="featured-content">
+                    <p class="text-label featured-label">This Week's Pick</p>
+                    <h2 class="heading-display featured-title">
+                        Twisted Gold Necklace
+                    </h2>
+                    <p class="text-body featured-description">
+                        Hand twisted 18k gold chain with a small pendant.
+                        Takes about 3 days to make. One of our most popular pieces
+                        this year.
+                    </p>
+                    <div class="featured-details">
+                        <div class="detail-row">
+                            <span class="detail-label">Material</span>
+                            <span class="detail-value">18K Gold</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">Weight</span>
+                            <span class="detail-value">12 grams</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">Length</span>
+                            <span class="detail-value">18 inches</span>
+                        </div>
+                    </div>
+                    <p class="featured-price">$1,350</p>
+                    <a href="#contact" class="btn-primary">Ask About This</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="collections" id="collections">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-header-left">
+                    <h2 class="heading-display section-title">Collections</h2>
+                    <p class="text-body section-subtitle">Browse what we have in store</p>
+                </div>
+                <a href="#" class="btn-text">View All</a>
+            </div>
+            <div class="collections-grid">
+                <div class="collection-item">
+                    <div class="collection-image">
+                        <img src="{% static 'maison_doree/images/maison-hero-03.jpg' %}" alt="Wedding rings">
+                    </div>
+                    <div class="collection-overlay">
+                        <h3 class="collection-name">Wedding</h3>
+                        <p class="collection-count">20 pieces</p>
+                    </div>
+                </div>
+                <div class="collection-item">
+                    <div class="collection-image">
+                        <img src="{% static 'maison_doree/images/maison-doree-01.jpg' %}" alt="Everyday jewelry">
+                    </div>
+                    <div class="collection-overlay">
+                        <h3 class="collection-name">Everyday</h3>
+                        <p class="collection-count">34 pieces</p>
+                    </div>
+                </div>
+                <div class="collection-item">
+                    <div class="collection-image">
+                        <img src="{% static 'maison_doree/images/maison-doree-02.jpg' %}" alt="Statement pieces">
+                    </div>
+                    <div class="collection-overlay">
+                        <h3 class="collection-name">Statement</h3>
+                        <p class="collection-count">15 pieces</p>
+                    </div>
+                </div>
+                <div class="collection-item">
+                    <div class="collection-image">
+                        <img src="{% static 'maison_doree/images/maison-doree-03.jpg' %}" alt="Classic gold">
+                    </div>
+                    <div class="collection-overlay">
+                        <h3 class="collection-name">Classic</h3>
+                        <p class="collection-count">10 pieces</p>
+                    </div>
+                </div>
+                <div class="collection-item">
+                    <div class="collection-image">
+                        <img src="{% static 'maison_doree/images/maison-doree-04.jpg' %}" alt="Men's jewelry">
+                    </div>
+                    <div class="collection-overlay">
+                        <h3 class="collection-name">Men's</h3>
+                        <p class="collection-count">12 pieces</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="story" id="story">
+        <div class="container">
+            <div class="story-grid">
+                <div class="story-content">
+                    <p class="text-label story-label">Who We Are</p>
+                    <h2 class="heading-display story-title">
+                        A Small Shop With Big Passion
+                    </h2>
+                    <p class="text-body story-text">
+                        Started in 1995 by Carlos and Maria, our shop has been making
+                        handmade gold jewelry for almost 30 years. We are a family business
+                        and we take pride in every single piece we make.
+                    </p>
+                    <p class="text-body story-text">
+                        Our kids grew up in the shop and now work alongside us.
+                        We are not a big brand. We are just people who love making jewelry.
+                    </p>
+                    <div class="story-signature">
+                        <p class="signature-name">Carlos & Maria</p>
+                        <p class="signature-title">Founders</p>
+                    </div>
+                </div>
+                <div class="story-images">
+                    <div class="story-image">
+                        <img src="{% static 'maison_doree/images/maison-doree-05.jpg' %}" alt="Workshop">
+                    </div>
+                    <div class="story-image">
+                        <img src="{% static 'maison_doree/images/maison-doree-06.jpg' %}" alt="Making jewelry">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="craftsmanship" id="craftsmanship">
+        <div class="container">
+            <div class="craft-grid">
+                <div class="craft-content">
+                    <p class="text-label">How We Work</p>
+                    <h2 class="heading-display craft-title">
+                        Made By Hand, Every Time
+                    </h2>
+                    <p class="text-body craft-text">
+                        We don't mass produce anything. Every piece goes through the same
+                        process from start to finish, done by hand in our workshop.
+                    </p>
+                    <ul class="craft-list text-body">
+                        <li>Gold sourced from trusted local suppliers</li>
+                        <li>Hand forged and shaped in our workshop</li>
+                        <li>Checked at each step before moving on</li>
+                        <li>Custom sizing available on request</li>
+                    </ul>
+                    <a href="#contact" class="btn-primary">Order a Custom Piece</a>
+                </div>
+                <div class="craft-image-wrapper">
+                    <div class="craft-image">
+                        <img src="{% static 'maison_doree/images/maison-doree-07.jpg' %}" alt="Workshop">
+                    </div>
+                    <div class="craft-stats">
+                        <div class="stat-item">
+                            <p class="stat-number">29</p>
+                            <p class="stat-label">Years Open</p>
+                        </div>
+                        <div class="stat-item">
+                            <p class="stat-number">5</p>
+                            <p class="stat-label">Goldsmiths</p>
+                        </div>
+                        <div class="stat-item">
+                            <p class="stat-number">3K+</p>
+                            <p class="stat-label">Pieces Made</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <div class="testimonials-header">
+                <p class="text-label">What People Say</p>
+                <h2 class="heading-display testimonials-title">Customer Reviews</h2>
+                <p class="text-body testimonials-subtitle">Real feedback from real customers</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                    </div>
+                    <p class="testimonial-text">
+                        Got my wedding band here and it came out perfect. They listened
+                        to exactly what I wanted and delivered.
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            <img src="{% static 'maison_doree/images/avatar-01.jpg' %}" alt="Jessica R.">
+                        </div>
+                        <div class="testimonial-info">
+                            <p class="testimonial-name">Jessica R.</p>
+                            <p class="testimonial-detail">Wedding Band</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                    </div>
+                    <p class="testimonial-text">
+                        Bought a necklace for my wife's birthday. She loved it.
+                        Really good quality and a fair price.
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            <img src="{% static 'maison_doree/images/avatar-02.jpg' %}" alt="David M.">
+                        </div>
+                        <div class="testimonial-info">
+                            <p class="testimonial-name">David M.</p>
+                            <p class="testimonial-detail">Gold Necklace</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                    </div>
+                    <p class="testimonial-text">
+                        My grandmother had a ring repaired here. They did a great job
+                        and were honest about the cost upfront.
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            <img src="{% static 'maison_doree/images/avatar-03.jpg' %}" alt="Sandra T.">
+                        </div>
+                        <div class="testimonial-info">
+                            <p class="testimonial-name">Sandra T.</p>
+                            <p class="testimonial-detail">Ring Repair</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-content">
+                    <p class="text-label">Come See Us</p>
+                    <h2 class="heading-display contact-title">
+                        Stop By The Shop
+                    </h2>
+                    <p class="text-body contact-text">
+                        We are open six days a week. Come in, look around,
+                        and talk to us about what you have in mind.
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <p class="contact-item-label">Address</p>
+                            <p class="contact-item-value">
+                                1204 Main Street<br>
+                                San Antonio, TX 78201
+                            </p>
+                        </div>
+                        <div class="contact-item">
+                            <p class="contact-item-label">Hours</p>
+                            <p class="contact-item-value">
+                                Mon – Sat, 9:00 AM to 6:00 PM<br>
+                                Sunday, Closed
+                            </p>
+                        </div>
+                        <div class="contact-item">
+                            <p class="contact-item-label">Contact</p>
+                            <p class="contact-item-value">
+                                <a href="tel:+12105559876">+1 (210) 555-9876</a><br>
+                                <a href="mailto:info@goldshop.com">info@goldshop.com</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <h3 class="form-title">Send Us a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label class="form-label" for="name">Your Name</label>
+                            <input type="text" id="name" name="name" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="email">Email</label>
+                            <input type="email" id="email" name="email" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="phone">Phone</label>
+                            <input type="tel" id="phone" name="phone" class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="message">Message</label>
+                            <textarea id="message" name="message" class="form-textarea"
+                                placeholder="What are you looking for?"></textarea>
+                        </div>
+                        <button type="submit" class="form-submit">Send</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <p class="footer-logo">Gold <span>Shop</span></p>
+                    <p class="footer-tagline">Handmade gold jewelry. Family owned since 1995.</p>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-column-title">Collections</h4>
+                    <ul class="footer-links">
+                        <li><a href="#collections">All Pieces</a></li>
+                        <li><a href="#">Wedding</a></li>
+                        <li><a href="#">Everyday</a></li>
+                        <li><a href="#">Men's</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-column-title">Info</h4>
+                    <ul class="footer-links">
+                        <li><a href="#story">About Us</a></li>
+                        <li><a href="#craftsmanship">How We Work</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copyright">© 2026 Gold Shop. Design: <a href="https://templatemo.com" target="_blank" rel="nofollow">TemplateMo</a></p>
+                <div class="footer-social">
+                    <a href="#">Instagram</a>
+                    <a href="#">Facebook</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="{% static 'maison_doree/js/templatemo-maison-doree.js' %}"></script>
+</body>
+</html>
